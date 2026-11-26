@@ -50,7 +50,7 @@ let g:xdg_configs = {
     \ 'undo': $XDG_DATA_HOME . '/vim/undo',
     \ 'directory': $XDG_DATA_HOME . '/vim/swap',
     \ 'backup': $XDG_DATA_HOME . '/vim/backup',
-    \ 'view': $XDG_CACHE_HOME . '/vim/view',
+    \ 'view': $XDG_CACHE_HOME . '/vim/view-v2',
     \ 'info': $XDG_CACHE_HOME . '/vim/info',
     \ 'after': g:dnotvim_config_home . '/after',
     \ }
@@ -115,6 +115,7 @@ endif
 
 set autowrite                       " Automatically write a file when leaving a modified buffer
 set shortmess+=filmnrxoOtT          " Abbrev. of messages (avoids 'hit enter')
+" Use a separate cache: legacy views replay removed plugin mappings and options.
 set viewoptions=folds,cursor,unix,slash " Restore views without overriding filetype/EditorConfig options
 set virtualedit=onemore             " Allow for cursor beyond last character
 set history=1000                    " Store a ton of history (default is 20)
